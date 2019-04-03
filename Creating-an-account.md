@@ -12,4 +12,11 @@ Once the window post message has been received it must be parsed and sent to ano
 
 This controller receiving the AJAX call makes the actual API call again Nosto’s API to create a new account. The endpoint for creating Nosto account is `https://api.nosto.com/accounts/create`. You’ll find the mandatory payload (json) fields for this endpoint from the table below. You will also need to authenticate with specific token when calling this endpoint. An example of such controller and API call can be found [here](https://github.com/Nosto/self-service-demo/blob/master/routes/api.js#L10).
 
-
+| Field   |      Type      |  Example Value    | Explanation  |
+|----------|:-------------|:------------------|:-------------|
+| name |  string | custom-platfrom-1234 | The name of the Nosto account to be created|
+| front_page_url |  string | https://www.store.com/store/1| The front page URL of the store|
+| platform |  string | custom-platfrom | The name of the e-commerce platforms. Must be pre-defined in Nosto|
+| owner|  object | `{name: "Test user", email: "example@email.com"}` | The owner object who is opening the account|
+| currency_code |  string | EUR | The default currency used for the store|
+| tokens |  array | `["API_SSO", "API_PRODUCTS"]` | What API tokens should be created for the account. Ask Nosto for the available ones.|
