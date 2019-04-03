@@ -20,3 +20,7 @@ This controller receiving the AJAX call makes the actual API call again Nosto’
 | owner|  object | `{name: "Test user", email: "example@email.com"}` | The owner object who is opening the account|
 | currency_code |  string | EUR | The default currency used for the store|
 | tokens |  array | `["API_SSO", "API_PRODUCTS"]` | What API tokens should be created for the account. Ask Nosto for the available ones.|
+
+The response from the account opening API contains the values of the requested API tokens. These tokens must be saved on the platform side along with the name of the Nosto account.
+
+Once the account is created the API_SSO token can be used for fetching the iframe that shows the current account status.
