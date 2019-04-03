@@ -10,6 +10,6 @@ You must create a listener for this post message and parse the email address fro
 
 Once the window post message has been received it must be parsed and sent to another controller in the platform via AJAX call. We have an example of parsing the data and making the AJAX call [here](https://github.com/Nosto/self-service-demo/blob/master/public/javascripts/iframeHandler.js). 
 
-This controller receiving the AJAX call makes the actual API call again Nosto’s API to create a new account. The endpoint for creating Nosto account is `https://api.nosto.com/accounts/create`. You’ll find the mandatory payload (json) fields for this endpoint from the table below. You will also need to authenticate with specific token when calling this endpoint. Example of such controller and API call can be found [here](https://github.com/Nosto/self-service-demo/blob/master/routes/api.js#L10).
+This controller receiving the AJAX call makes the actual API call again Nosto’s API to create a new account. The endpoint for creating Nosto account is `https://api.nosto.com/accounts/create`. You’ll find the mandatory payload (json) fields for this endpoint from the table below. You will also need to authenticate with specific token when calling this endpoint. An example of such controller and API call can be found [here](https://github.com/Nosto/self-service-demo/blob/master/routes/api.js#L10).
 
 
