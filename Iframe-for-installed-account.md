@@ -5,8 +5,8 @@ The endpoint for fetching the URL is `http://my.nosto.com/hub/{platform}/load` w
 
 The mandatory payload fields are listed in the table below.
 
-| Field   |      Type      |  Example Value    | Explanation  |
-|----------|:-------------|:------------------|:-------------|
+| Field   | Type      |  Example Value    | Explanation  |
+|:----------|:-------------|:------------------|:-------------|
 | first_name |  string | Test | First name of the logged in user|
 | last_name |  string | Example | Last name of the logged in user|
 | email |  string | test.example@examplestore.com | Email address of the logged in user|
